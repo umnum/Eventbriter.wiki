@@ -20,8 +20,9 @@
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
 | `name`               | string    | not null,                      |
-| `venue`              | string    |                                |
+| `location`           | string    |                                |
 | `format`             | string    | not null                       |
+| `description`        | text      | not null                       |
 | `organizer_id`       | integer   | not null, indexed, foreign key |
 | `start_date`         | string    | not null                       |
 | `end_date`           | string    | not null                       |
@@ -48,7 +49,7 @@
 + `event_id` references `events`  
 + index on `event_id`
 
-## `bookmarks`
+## `likes`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
