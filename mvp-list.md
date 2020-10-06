@@ -25,7 +25,7 @@ FSProject, a Eventbrite clone, is a self-service ticketing application that allo
   + Logged in users can view a list of liked events
 
 ### 6. Search Events (10/21/2020, 1 day)
-  + Users can search for a list events through text
+  + Users can search for a list events of through text
 
 ### 7. Google Maps Integration (10/22/2020, 1 day)
   + Users can view the location of an event through Google Maps API
