@@ -1,6 +1,6 @@
 #  MVP List
 
-FSProject, a Eventbrite clone, is a self-service ticketing application that allows users to create, share, bookmark and attend events.
+FSProject, an Eventbrite clone, is a self-service ticketing application that allows users to create, share, like and attend events.
 
 ### 1. Hosting on Heroku (10/13/2020)
 
