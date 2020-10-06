@@ -1,2 +1,76 @@
 # Postgres Database Schema
 
+## `users`
+| column name       | data type | details                   |
+|:------------------|:---------:|:--------------------------|
+| `id`              | integer   | not null, primary key     |
+| `username`        | string    | not null, indexed, unique |
+| `email`           | string    | not null, indexed, unique |         
+| `password_digest` | string    | not null                  |
+| `session_token`   | string    | not null, indexed, unique |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
+
++ index on `username, unique: true`
++ index on `email, unique: true`
++ index on `session_token, unique: true`
+  
+## `events`
+| column name          | data type | details                        |
+|:---------------------|:---------:|:-------------------------------|
+| `id`                 | integer   | not null, primary key          |
+| `name`               | string    | not null,                      |
+| `venue`              | string    |                                |
+| `format`             | string    | not null                       |
+| `organizer_id`       | integer   | not null, indexed, foreign key |
+| `start_date`         | string    | not null                       |
+| `end_date`           | string    | not null                       |
+| `timezone`           | string    | not null                       |
+| `capacity`           | string    |                                |
+| `status`             | string    | not null                       |
+| `is_sold_out`        | boolean   |                                |
+| `start_sales_date`   | string    |                                |
+| `created_at`         | datetime  | not null                       |
+| `updated_at`         | datetime  | not null                       |
+
++ `organizer_id` references `users`
++ index on `organizer_id`
+  
+## `categories`
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `name`            | string    | not null                       |
+| `event_id`        | integer   | not null, indexed, foreign key |             
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
++ `event_id` references `events`  
++ index on `event_id`
+
+## `bookmarks`
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `user_id`         | integer   | not null, indexed, foreign key |             
+| `event_id`        | integer   | not null, indexed, foreign key |             
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
++ `user_id` references `users`  
++ `event_id` references `events`
++ index on `[:user_id, :event_id], unique: true`
+
+## `tickets`
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `user_id`         | integer   | not null, foreign key          |             
+| `event_id`        | integer   | not null, foreign key          |             
+| `price`           | float     | not null                       |
+| `currency`        | string    | not null                       |
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
++ `user_id` references `users`  
++ `event_id` references `events`
