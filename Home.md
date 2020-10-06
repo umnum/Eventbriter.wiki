@@ -1,5 +1,5 @@
 Welcome to the FSProject wiki!
 
-# Bluebird Design Documents
+# FSProject Design Documents
 
 [FSProject Live]()
