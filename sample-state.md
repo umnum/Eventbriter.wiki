@@ -63,8 +63,8 @@ entities: {
           price: 50.00,
           currency: USD,
           capacity: 100
-        },
-  }
-}
+        }
+   }
+ }
 }
 ```
