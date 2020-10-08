@@ -21,7 +21,7 @@
 | `id`                 | integer   | not null, primary key          |
 | `name`               | string    | not null,                      |
 | `location`           | string    |                                |
-| `format`             | string    | not null                       |
+| `type`               | string    | not null                       |
 | `description`        | text      | not null                       |
 | `organizer_id`       | integer   | not null, indexed, foreign key |
 | `category_id`        | integer   | not null, indexed, foreign key |
@@ -74,3 +74,24 @@
 
 + `user_id` references `users`  
 + `event_id` references `events`
+
+## `keywords`
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `name`            | string    | not null                       |
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
+## `tags`
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `keyword_id`      | integer   | not null, indexed, foreign key |             
+| `event_id`        | integer   | not null, indexed, foreign key |             
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
++ `keyword_id` references `keywords`  
++ `event_id` references `categories`
++ index on `[:keyword_id, :event_id], unique: true`
