@@ -14,14 +14,16 @@ entities: {
       name: 'Cooking Class',
       location: '2640 Steiner St, San Francisco, CA',
       type: 'Class, Training, or Workshop',
-      category: 'Family & Education'
+      category: 'Family & Education',
       description: 'Welcome to my risotto cooking class!',
       organizerId: 1,
+      categoryId: 3,
       startDate: 'October 13, 2020 9:30AM',
       endDate: 'October 13, 2020 12:00PM',
       timezone: 'PDT',
       capacity: 10,
       status: 'On Sale',
+      isSoldOut: false,
       startSalesDate: 'October 1, 2020: 12:00PM'
     },
     5: {
@@ -32,11 +34,13 @@ entities: {
       category: 'Film, Media, & Entertainment',
       description: 'Comedian Dave Chappelle is back for a Halloween performance at the Comedy Cellar',
       organizerId: 1,
+      categoryId: 7,
       startDate: 'October 31, 2020 10:30PM',
       endDate: 'November 1, 2020 1:00AM',
       timezone: 'EDT',
       capacity: 100,
       status: 'Sold Out',
+      isSoldOut: true,
       startSalesDate: 'October 5, 2020: 12:00PM'
     },
   },
@@ -64,7 +68,65 @@ entities: {
           currency: USD,
           capacity: 100
         }
-   }
+  },
+  categories: {
+      1: {
+          id: 1,
+          name: "Arts"
+       },
+      2: {
+          id: 2,
+          name: "Business"
+       }
+  },
+  likes: {
+      12: {
+          id: 12,
+          userId: 1,
+          eventId: 17
+        },
+      22: {
+          id: 22,
+          userId: 21,
+          eventId: 5
+        },
+      32: {
+          id: 32,
+          userId: 33,
+          eventId: 3
+        }
+  },
+  keywords: {
+      21: {
+          id: 21,
+          name: "halloween"
+        },
+      19: {
+          id: 19,
+          name: "comedy"
+        },
+      77: {
+          id: 77,
+          name: "cooking"
+        }
+  },
+  tags: {
+      13: {
+          id: 13,
+          keyword_id: 19,
+          eventId: 5 
+        },
+      44: {
+          id: 44,
+          keyword_id: 77,
+          eventId: 3
+        },
+      81: {
+          id: 81,
+          keyword_id: 21,
+          eventId: 5
+        }
+  }
  }
 }
 ```
