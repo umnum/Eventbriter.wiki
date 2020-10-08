@@ -9,27 +9,32 @@ FSProject, an Eventbrite clone, is a self-service ticketing application that all
   + Users can use a demo login to try the site
   + Users can't use certain features without logging in (creating & liking events)
 
-### 3. Events (10/16/2020, 2 days)
+### 3. Event creation, updating, and deleting (10/16/2020, 2 days)
   + Logged in users can create events
+  + Logged in users can edit their events
+  + Logged in users can delete their events
   + Users can view a list of events
 
-### 4. Tickets (10/18/2020, 2 days)
+### 4. Event show page with Google Maps (10/17/2020, 1 days)
+  + Users can view an event's page info with Google Maps location displayed
+
+### 5. Tickets (10/19/2020, 2 days)
   + Logged in users can purchase tickets to events
-  + Logged in users can view upcoming and past tickets
+  + Logged in users can view upcoming and past purchased tickets
+  + Logged in users can edit their ticket info (contact/company info)
+  + Logged in users can request a ticket refund (if an event allows refunds)
 
-### 5. Categories (10/19/2020, 1 day)
-  + Users can view a list of events by category
+### 6. Search events by categories (10/20/2020, 1 day)
+  + Users can search for and view a list of events by category
 
-### 5. Liked Events (10/20/2020, 1 day)
+### 7. Liked events and filtering (10/21/2020, 1 day)
   + Logged in users can like an event
-  + Logged in users can view a list of liked events
+  + Logged in users can view a list of their liked events
+  + Users can filter a list of events by category, date, type, price, and currency.
 
-### 6. Search Events (10/21/2020, 1 day)
-  + Users can search for a list events of through text
+### 8. Search by tags (10/22/2020, 1 day)
+  + Users can search for tagged events by their keywords.
 
-### 7. Google Maps Integration (10/22/2020, 1 day)
-  + Users can view the location of an event through Google Maps API
-
-### 8. Production README (10/23/2020, 0.5 days)
+### 9. Production README (10/23/2020, 0.5 days)
 
 
