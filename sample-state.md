@@ -49,6 +49,21 @@ entities: {
     	 id: 1,
          userId: 3,
          eventId: 4
+        },
+      12: {
+          id: 12,
+          userId: 1,
+          eventId: 17
+        },
+      22: {
+          id: 22,
+          userId: 21,
+          eventId: 5
+        },
+      32: {
+          id: 32,
+          userId: 33,
+          eventId: 3
         }
   },
   tickets: {
@@ -78,23 +93,6 @@ entities: {
           id: 2,
           name: "Business"
        }
-  },
-  likes: {
-      12: {
-          id: 12,
-          userId: 1,
-          eventId: 17
-        },
-      22: {
-          id: 22,
-          userId: 21,
-          eventId: 5
-        },
-      32: {
-          id: 32,
-          userId: 33,
-          eventId: 3
-        }
   },
   keywords: {
       21: {
