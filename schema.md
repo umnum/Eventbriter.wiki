@@ -24,6 +24,7 @@
 | `format`             | string    | not null                       |
 | `description`        | text      | not null                       |
 | `organizer_id`       | integer   | not null, indexed, foreign key |
+| `category_id`        | integer   | not null, indexed, foreign key |
 | `start_date`         | string    | not null                       |
 | `end_date`           | string    | not null                       |
 | `timezone`           | string    | not null                       |
@@ -35,6 +36,7 @@
 | `updated_at`         | datetime  | not null                       |
 
 + `organizer_id` references `users`
++ `category_id` references `categories`
 + index on `organizer_id`
   
 ## `categories`
@@ -42,7 +44,6 @@
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
 | `name`            | string    | not null                       |
-| `event_id`        | integer   | not null, indexed, foreign key |             
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
@@ -70,6 +71,7 @@
 | `event_id`        | integer   | not null, foreign key          |             
 | `price`           | float     | not null                       |
 | `currency`        | string    | not null                       |
+| `quantity`        | integer   | not null                       |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
