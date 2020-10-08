@@ -47,9 +47,6 @@
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-+ `event_id` references `events`  
-+ index on `event_id`
-
 ## `likes`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
