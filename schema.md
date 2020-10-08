@@ -19,8 +19,10 @@
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
-| `name`               | string    | not null,                      |
-| `location`           | string    |                                |
+| `name`               | string    | not null                       |
+| `location`           | string    | not null                       |
+| `longitude`          | float     |                                |
+| `latitude`           | float     |                                |
 | `type`               | string    | not null                       |
 | `description`        | text      | not null                       |
 | `organizer_id`       | integer   | not null, indexed, foreign key |
