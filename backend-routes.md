@@ -32,7 +32,7 @@
 + `DELETE /categories` - remove a category
 
 ### `tickets`
-+ `GET /api/tickets` - returns purchased tickets
++ `GET /api/users/:user_id/tickets` - returns purchased tickets
 + `GET /api/tickets/:id` - returns order info for purchased ticket
 + `POST /api/tickets` - purchase a quantity of tickets
 + `PATCH /api/events/:id` - edit ticket info (contact/work info)
