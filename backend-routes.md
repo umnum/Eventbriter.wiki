@@ -22,7 +22,7 @@
 + `DELETE /api/events/:id` - remove an event
 
 ### `likes`
-+ `GET /api/:user_id/likes` - returns a user's liked events
++ `GET /api/users/:user_id/likes` - returns a user's liked events
 + `POST /api/events/:event_id/likes` - like an event
 + `DELETE /api/events/:event_id/likes` - unlike an event
 
