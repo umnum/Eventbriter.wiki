@@ -27,9 +27,10 @@
 + `DELETE /api/events/:event_id/likes` - unlike an event
 
 ### `categories`
-+ `GET /categories` - returns all categories
-+ `POST /categories` - create a category
-+ `DELETE /categories` - remove a category
++ `GET /api/categories` - returns all categories
++ `GET /api/categories/:id` - returns a category
++ `POST /api/categories` - create a category
++ `DELETE /api/categories` - remove a category
 
 ### `tickets`
 + `GET /api/users/:user_id/tickets` - returns purchased tickets
