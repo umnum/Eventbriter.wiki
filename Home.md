@@ -1,4 +1,6 @@
-Welcome to the FSProject wiki!
+Welcome to the Eventbriter wiki!
+
+https://eventbriter-app.herokuapp.com/#/
 
 # FSProject Design Documents
 
