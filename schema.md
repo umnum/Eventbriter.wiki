@@ -22,7 +22,7 @@
 | `location`           | string    | not null                       |
 | `longitude`          | float     |                                |
 | `latitude`           | float     |                                |
-| `type`               | string    | not null                       |
+| `event_type`         | string    | not null                       |
 | `description`        | text      | not null                       |
 | `organizer_id`       | integer   | not null, indexed, foreign key |
 | `category_id`        | integer   | not null, indexed, foreign key |
