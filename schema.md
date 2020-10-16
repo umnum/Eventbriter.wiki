@@ -47,6 +47,7 @@
 | `name`            | string    | not null                       |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
++ index on `name, unique: true`
 
 ## `likes`
 | column name       | data type | details                        |
