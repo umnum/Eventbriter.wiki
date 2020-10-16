@@ -29,8 +29,8 @@
 ### `categories`
 + `GET /api/categories` - returns all categories
 + `GET /api/categories/:id` - returns a category
-+ `POST /api/categories` - create a category
-+ `DELETE /api/categories` - remove a category
++ `POST /categories` - create a category
++ `DELETE /categories/:id` - remove a category
 
 ### `tickets`
 + `GET /api/users/:user_id/tickets` - returns purchased tickets
