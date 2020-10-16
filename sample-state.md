@@ -16,7 +16,6 @@ entities: {
       latitude: 37.793906,
       longitude: -122.436340,
       type: 'Class, Training, or Workshop',
-      category: 'Family & Education',
       description: 'Welcome to my risotto cooking class!',
       organizerId: 1,
       categoryId: 3,
