@@ -4,6 +4,7 @@
 + `/login`
 + `/signup`
 + `/users/:userId`
++ `/users/:userId/events`
 + `/users/:userId/likes`
 + `/events`
 + `/events/new`
