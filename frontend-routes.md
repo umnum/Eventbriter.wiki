@@ -11,6 +11,6 @@
 + `/events/:eventId`
 + `/events/:eventId/edit`
 + `/users/:userId/tickets`
-+ `/tickets/new`
 + `/tickets/:ticketId`
++ `/tickets/new`
 + `/tickets/:ticketId/edit`
