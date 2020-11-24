@@ -67,7 +67,8 @@
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
 | `user_id`         | integer   | not null, foreign key          |             
-| `event_id`        | integer   | not null, foreign key          |             
+| `event_id`        | integer   | not null, foreign key          |
+| `name`            | string    | not null                       |
 | `price`           | float     | not null                       |
 | `currency`        | string    | not null                       |
 | `quantity`        | integer   | not null                       |
