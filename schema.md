@@ -78,6 +78,17 @@
 + `user_id` references `users`  
 + `event_id` references `events`
 
+## `purchased_tickets`
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `user_id`         | integer   | not null, foreign key          |             
+| `ticket_id`       | string    | not null, foreign key          |
+| `quantity`        | integer   | not null                       |
+
++ `user_id` references `users`  
++ `ticket_id` references `tickets`
+
 ## `keywords`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
