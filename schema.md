@@ -29,7 +29,8 @@
 | `start_date`         | datetime  | not null                       |
 | `end_date`           | datetime  | not null                       |
 | `timezone`           | string    | not null                       |
-| `capacity`           | string    |                                |
+| `capacity`           | integer   |                                |
+| `tickets_sold`       | integer   |                                |
 | `status`             | string    | not null                       |
 | `is_sold_out`        | boolean   |                                |
 | `start_sales_date`   | datetime  |                                |
@@ -72,6 +73,7 @@
 | `price`           | float     | not null                       |
 | `currency`        | string    | not null                       |
 | `quantity`        | integer   | not null                       |
+| `tickets_sold`    | integer   |                                |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
